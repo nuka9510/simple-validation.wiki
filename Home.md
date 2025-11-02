@@ -72,20 +72,10 @@ simpleValidation.Validation;
 
 ---
 
-## [Types](https://github.com/nuka9510/simple-validation/wiki/Types)
-
-- `@nuka9510/simple-validation`에서 사용되는 `type`들의 정의
-
----
-
 ## [Interfaces](https://github.com/nuka9510/simple-validation/wiki/Interfaces)
 
 > ### [result](https://github.com/nuka9510/simple-validation/wiki/Interfaces#result)
 > - 결과 값 객체
-> ### [dateEl](https://github.com/nuka9510/simple-validation/wiki/Interfaces#dateel)
-> ### [el](https://github.com/nuka9510/simple-validation/wiki/Interfaces#el)
-> - validation check할 Element를 담는 객체
-> ### [radio](https://github.com/nuka9510/simple-validation/wiki/Interfaces#radio)
 > ### [regex](https://github.com/nuka9510/simple-validation/wiki/Interfaces#regex)
 > - validation에 사용할 정규식을 담은 객체
 > ### [config](https://github.com/nuka9510/simple-validation/wiki/Interfaces#config)
