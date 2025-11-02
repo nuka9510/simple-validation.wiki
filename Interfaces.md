@@ -10,34 +10,6 @@
 
 ---
 
-# dateEl
-
-| Property |  |  |  |
-| --- | --- | --- | --- |
-| S | `InputElement` | `optional` |  |
-| E | `InputElement` | `optional` |  |
-
----
-
-# el
-
-- validation check할 Element를 담는 객체
-
-| Property |  |  |  |
-| --- | --- | --- | --- |
-| el | `InputElement[]` | `optional` |  |
-| date | `{ [date: string]: dateEl }` | `optional` |  |
-
----
-
-# radio
-
-| Property |  |  |  |
-| --- | --- | --- | --- |
-| `[required: string]` | `InputElement[]` |  |  |
-
----
-
 # regex
 
 - validation에 사용할 정규식을 담은 객체
