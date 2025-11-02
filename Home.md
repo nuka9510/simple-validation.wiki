@@ -93,9 +93,26 @@ console.debug(validation.result);
 
 ## [Interfaces](https://github.com/nuka9510/simple-validation/wiki/Interfaces)
 
+> ### [result](https://github.com/nuka9510/simple-validation/wiki/Interfaces#result)
+> - 결과 값 객체
+> ### [dateEl](https://github.com/nuka9510/simple-validation/wiki/Interfaces#dateel)
+> ### [el](https://github.com/nuka9510/simple-validation/wiki/Interfaces#el)
+> - validation check할 Element를 담는 객체
+> ### [radio](https://github.com/nuka9510/simple-validation/wiki/Interfaces#radio)
+> ### [regex](https://github.com/nuka9510/simple-validation/wiki/Interfaces#regex)
+> - validation에 사용할 정규식을 담은 객체
+> ### [config](https://github.com/nuka9510/simple-validation/wiki/Interfaces#config)
+> - validation 초기화를 위한 객체
+
 ---
 
 ## [Classes](https://github.com/nuka9510/simple-validation/wiki/Classes)
+
+> ### [Validation](https://github.com/nuka9510/simple-validation/wiki/Classes#validation)
+> - Validation Check를 위한 객체
+>> #### [Constructor](https://github.com/nuka9510/simple-validation/wiki/Classes#constructor)
+>> #### [Instance properties](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-properties)
+>> #### [Instance methods](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-methods)
 
 ---
 
