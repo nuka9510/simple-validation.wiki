@@ -16,7 +16,7 @@
 
 | Property |  |  |  |
 | --- | --- | --- | --- |
-| `[pattern: string]` | `RegExp` |  |  |
+| `[pattern: string]` | `RegExp` |  | * `pattern`은 `data-sv-pattern`의 값 |
 
 ---
 
