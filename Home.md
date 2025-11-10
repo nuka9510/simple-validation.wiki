@@ -1,6 +1,6 @@
 # @nuka9510/simple-validation - Wiki
 
-- simple validation util for web front-end
+* simple validation util for web front-end
 
 ---
 
@@ -50,19 +50,19 @@ npm i @nuka9510/simple-validation
 
 ## Usage
 
-- js
+* js
 
 ```js
 simpleValidation.Validation;
 ```
 
-- mjs
+* mjs
 
 ```js
 import { Validation } from "@nuka9510/simple-validation";
 ```
 
-- cjs
+* cjs
 
 ```js
 const simpleValidation = require('@nuka9510/simple-validation');
@@ -74,22 +74,22 @@ simpleValidation.Validation;
 
 ## [Interfaces](https://github.com/nuka9510/simple-validation/wiki/Interfaces)
 
-> ### [result](https://github.com/nuka9510/simple-validation/wiki/Interfaces#result)
-> - 결과 값 객체
-> ### [regex](https://github.com/nuka9510/simple-validation/wiki/Interfaces#regex)
-> - validation에 사용할 정규식을 담은 객체
-> ### [config](https://github.com/nuka9510/simple-validation/wiki/Interfaces#config)
-> - validation 초기화를 위한 객체
+* **[result](https://github.com/nuka9510/simple-validation/wiki/Interfaces#result)**
+  * 결과 값 객체
+* **[regex](https://github.com/nuka9510/simple-validation/wiki/Interfaces#regex)**
+  * validation에 사용할 정규식을 담은 객체
+* **[config](https://github.com/nuka9510/simple-validation/wiki/Interfaces#config)**
+  * validation 초기화를 위한 객체
 
 ---
 
 ## [Classes](https://github.com/nuka9510/simple-validation/wiki/Classes)
 
-> ### [Validation](https://github.com/nuka9510/simple-validation/wiki/Classes#validation)
-> - Validation Check를 위한 객체
->> #### [Constructor](https://github.com/nuka9510/simple-validation/wiki/Classes#constructor)
->> #### [Instance properties](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-properties)
->> #### [Instance methods](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-methods)
+* **[Validation](https://github.com/nuka9510/simple-validation/wiki/Classes#validation)**
+  * Validation Check를 위한 객체
+  * [Constructor](https://github.com/nuka9510/simple-validation/wiki/Classes#constructor)
+  * [Instance properties](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-properties)
+  * [Instance methods](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-methods)
 
 ---
 
