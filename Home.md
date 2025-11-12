@@ -90,6 +90,11 @@ simpleValidation.Validation;
   * [Constructor](https://github.com/nuka9510/simple-validation/wiki/Classes#constructor)
   * [Instance properties](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-properties)
   * [Instance methods](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-methods)
+* **[Phase](https://github.com/nuka9510/simple-validation/wiki/Classes#phase)**
+  * Validation Check 단계를 확인 하기 위한 객체
+  * [Enum constants](https://github.com/nuka9510/simple-validation/wiki/Classes#enum-constants)
+  * [Instance properties](https://github.com/nuka9510/simple-validation/wiki/Classes#instance-properties-1)
+  * [Static methods](https://github.com/nuka9510/simple-validation/wiki/Classes#static-methods)
 
 ---
 
